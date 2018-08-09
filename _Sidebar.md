@@ -1,1 +1,1 @@
-This is a sidebar?
+This is a sidebar thingy
